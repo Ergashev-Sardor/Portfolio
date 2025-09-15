@@ -1,0 +1,36 @@
+.banner {
+    display: flex;
+    justify-content: center;  
+    align-items: center;  
+    max-width: 1920px;    
+    width: 100%;
+    height: 800px;
+    background: url('../../assets/img/background.jpg') no-repeat center center;
+    background-size: cover;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* <-- ключевой момент */
+        text-align: center;  /* чтобы текст был по центру */
+    }
+
+    &__title {
+        font-weight: 700;
+        font-size: 40px;
+        color: #000;
+        margin-bottom: 20px; /* расстояние между текстом и кнопкой */
+    }
+
+    &__button {
+        font-weight: 700;
+        border-radius: 10px;
+        width: 237px;
+        height: 57px;
+        background: var(--button-lang);
+        color: var(--button-color);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,65 @@
+.main {
+    max-width: 1920px;
+    width: 100%;
+    background: var(--maincontent-bg);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 карточки в ряд */
+    gap: 40px; /* отступы между карточками */
+    justify-items: center; /* центрируем карточки */
+    padding: 40px;
+
+    &__title {
+        grid-column: 1 / -1; /* заголовок на всю ширину */
+        font-weight: 700;
+        font-size: 40px;
+        color: #fff;
+        text-align: center;
+        // margin-bottom: 40px;
+        list-style: none;
+    }
+
+    &__card {
+        border-radius: 10px;
+        width: 300px;
+        height: 300px;
+        background:  var(--cards-bg);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px;
+
+        &_img {
+            border-radius: 10px;
+            width: 282px;
+            height: 265px;
+            object-fit: cover;
+        }
+
+        &_title {
+            font-weight: 6  00;
+            font-size: 20px;
+            color: var(--main-txt);
+            margin-top: 10px;
+        }
+
+        &_text {
+            font-weight: 500;
+            font-size: 14px;
+            text-align: center;
+            color: var(--main-txt);
+        }
+
+        &_button {
+            border-radius: 10px;
+            width: 168px;
+            height: 40px;
+            background: var(--button-lang);
+            color: var( --button-color);
+            font-weight: 600;
+            font-size: 20px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    }
+}

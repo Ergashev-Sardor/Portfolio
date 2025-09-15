@@ -1,0 +1,116 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--header-bg);
+  display: flex;
+  padding: 0 20px;
+  max-width: 1920px;
+  width: 100%;
+  margin: 0;
+  height: 70px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+
+  &__title {
+    font-size: 40px;
+    color: var(--header-title);
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 513px;
+
+    a {
+      color: var(--color);
+      text-decoration: none;
+      font-size: 18px;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #005bff;
+      }
+    }
+  }
+
+  /* общий контейнер для кнопок */
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px; // расстояние между кнопками
+  }
+
+  &__theme {
+    position: relative;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--color);
+    overflow: hidden;
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+
+    span {
+      display: inline-block;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sun {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .moon {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+
+    &.animating .sun {
+      transform: translateY(-100%);
+      opacity: 1;
+    }
+
+    &.animating .moon {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  /* кнопка языка */
+  .controls__lang {
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: 1px solid var(--color);
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--color);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      background-color: var(--button-bg);
+    }
+  }
+}
