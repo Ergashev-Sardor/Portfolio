@@ -9,26 +9,27 @@ const translations = {
       {
         title: "React App 🛍️",
         desc: "Минимальная настройка React с использованием Vite, поддержкой HMR и конфигурацией ESLint.",
+        link: "https://github.com/Ergashev-Sardor/React__App.git", 
       },
       {
         title: "React Todo App ⚙️",
-        desc: "Простое и адаптивное приложение для задач, созданное на React и TypeScript. Пользователи могут добавлять, редактировать, удалять и отмечать задачи как выполненные.",
+        desc: "Простое и адаптивное приложение для задач, созданное на React и TypeScript.",
+        link: "https://github.com/Ergashev-Sardor/Todo.git", 
       },
       {
         title: "React Weather App ☁️",
-        desc: "Простое и адаптивное погодное приложение на React и JavaScript. Пользователи могут проверять текущую погоду, прогноз и переключать Цельсий/Фаренгейт.",
+        desc: "Простое и адаптивное погодное приложение на React и JavaScript.",
+        link: "https://github.com/Ergashev-Sardor/Weather__App.git", 
       },
       {
         title: "Updated Game 🕹️",
-        desc: "Updated Game — простая игра на HTML, CSS и JavaScript, где игрок собирает очки, преодолевает препятствия и соревнуется за лучший результат.",
-      },
-      {
-        title: "Game Random Number 9",
-        desc: "Game Random Number — простая игра на HTML, CSS и JavaScript, где игрок пытается угадать случайное число как можно быстрее.",
+        desc: "Updated Game — простая игра на HTML, CSS и JavaScript.",
+        link: "https://github.com/Ergashev-Sardor/updated-game.git", 
       },
       {
         title: "Vue App Game 🕹️",
-        desc: "My Vue App Game — стратегическая мини-игра, вдохновленная StarCraft II, созданная на Vue.js. Игроки управляют юнитами и взаимодействуют с простыми RTS-механиками.",
+        desc: "My Vue App Game — стратегическая мини-игра, вдохновленная StarCraft II.",
+        link: "https://github.com/Ergashev-Sardor/myVue-App_Game.git", 
       },
     ],
   },
@@ -39,26 +40,27 @@ const translations = {
       {
         title: "React App 🛍️",
         desc: "A minimal React setup using Vite, featuring Hot Module Replacement (HMR) and ESLint configuration.",
+        link: "https://github.com/Ergashev-Sardor/React__App.git",
       },
       {
         title: "React Todo App ⚙️",
-        desc: "A simple and responsive Todo application built with React and TypeScript. Users can add, edit, delete, and mark tasks as completed.",
+        desc: "A simple and responsive Todo application built with React and TypeScript.",
+        link: "https://github.com/Ergashev-Sardor/Todo.git",
       },
       {
         title: "React Weather App ☁️",
-        desc: "A simple and responsive weather application built with React and JavaScript. Users can check current weather, forecast, and switch between Celsius and Fahrenheit.",
+        desc: "A simple and responsive weather application built with React and JavaScript.",
+        link: "https://github.com/Ergashev-Sardor/Weather__App.git",
       },
       {
         title: "Updated Game 🕹️",
-        desc: "Updated Game — a simple HTML, CSS, and JavaScript game where the player collects points, overcomes obstacles, and competes for the best score.",
-      },
-      {
-        title: "Game Random Number 9",
-        desc: "Game Random Number — a simple HTML, CSS, and JavaScript game where the player tries to guess a random number as quickly as possible.",
+        desc: "Updated Game — a simple HTML, CSS, and JavaScript game.",
+        link: "https://github.com/Ergashev-Sardor/updated-game.git",
       },
       {
         title: "Vue App Game 🕹️",
-        desc: "My Vue App Game — a strategy mini-game inspired by StarCraft II, built with Vue.js. Players control units and interact with simple RTS-style mechanics.",
+        desc: "My Vue App Game — a strategy mini-game inspired by StarCraft II, built with Vue.js.",
+        link: "https://github.com/Ergashev-Sardor/myVue-App_Game.git",
       },
     ],
   },

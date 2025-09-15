@@ -7,10 +7,15 @@ import Footer from "./components/Footer/Footer";
 
 function App() {
   const [lang, setLang] = useState("ru");
-  const [theme, setTheme] = useState("light");
+
+  // при старте читаем тему из localStorage или ставим light
+  const [theme, setTheme] = useState(() => {
+    return localStorage.getItem("theme") || "light";
+  });
 
   useEffect(() => {
     document.body.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme); // сохраняем тему
   }, [theme]);
 
   const toggleLang = () => setLang(prev => (prev === "ru" ? "en" : "ru"));
